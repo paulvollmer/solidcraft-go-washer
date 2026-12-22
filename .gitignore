@@ -1,0 +1,7 @@
+.DS_Store
+*.sc
+*.sc.bak
+*.sc.lock
+*.png
+
+internal/gen/gen
