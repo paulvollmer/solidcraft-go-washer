@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-30
+
+### Changed
+
+- Require [solidcraft-go](https://github.com/paulvollmer/solidcraft-go) `v0.2.0`. The document revision is `solidcraftgowasher.Version` (`v0.2.0`).
+
 ## [0.1.0] - 2026-12-30
 
 ### Added
@@ -22,5 +28,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Require [solidcraft-go](https://github.com/paulvollmer/solidcraft-go) `v0.0.0-20261221123718-6093089393a3` and [solidcraft-go-materials](https://github.com/paulvollmer/solidcraft-go-materials) `v0.0.0-20261217184128-bb937a92b2fa`.
 - Dual license: [MIT](LICENSE-MIT) or [Apache 2.0](LICENSE-APACHE).
 
-[Unreleased]: https://github.com/paulvollmer/solidcraft-go-washer/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/paulvollmer/solidcraft-go-washer/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/paulvollmer/solidcraft-go-washer/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/paulvollmer/solidcraft-go-washer/releases/tag/v0.1.0

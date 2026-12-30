@@ -67,7 +67,7 @@ part := din125.WasherM6A()
 
 ## Model
 
-The body uses `metals.Steel1045`. The document revision is `solidcraftgowasher.Version` (`v0.1.0`).
+The body uses `metals.Steel1045`. The document revision is `solidcraftgowasher.Version` (`v0.2.0`).
 
 The disc is a cylinder of diameter `d2` and height `h`, with its base at `z = -h/2`. The bore is a cutter of diameter `d1`, 0.2 mm past each face, and it cuts only the washer body.
 
